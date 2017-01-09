@@ -26,3 +26,4 @@ Chrome でしか動作しません。
 
 [ニコニコ動画](http://www.nicovideo.jp)
 
+![png](https://www.google.co.jp/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png)
